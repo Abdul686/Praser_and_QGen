@@ -1,0 +1,334 @@
+[
+    {
+        "name": "__udmy_2_v57r",
+        "value": "1fae92c08153446da1f811f4f6b50b92",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521941.334961,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_brand",
+        "value": "373797INen_US",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.258995,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_marketplace_country",
+        "value": "IN",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.259316,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_price_country",
+        "value": "IN",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.259567,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_release",
+        "value": "328cc878b6d1b4abc6dc",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.25983,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_version",
+        "value": "1",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.260419,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_language",
+        "value": "en",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.260706,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_device",
+        "value": "None",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.261073,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_country_code",
+        "value": "IN",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1771985971.335386,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "__cf_bm",
+        "value": "Cvs67iDLwgeuDXdtBP5wESfZSboL33a5RRWkrirCqh0-1771985884-1.0.1.1-YVUfGc_LkLbsH8gCAYI94KwN9CfntTcfQK54iWONK0Y7kAvij4KCwl969pJq7KC.Q1s95dNiRf2e5rJYKdmjyvyjv62eHHJLRnvLSGYvaXs",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1771987707.915007,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "__cfruid",
+        "value": "4961c5672c7b54546426f1ed6b4f7a7e80e2e7fd-1771985884",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "__cf_bm",
+        "value": "IRDvAm0AACF6lG0ylLC_1p_uUedIB9ePdgLRtFvByq0-1771985885-1.0.1.1-WW.9X1fLwpBxt2AREirRe6JwgOqgvsswaFCHj63aQQtduR8avkquYDESFvnIn78uJCTDNyW9QCohSwr7953c7cgw2yci5Y3yG0NW.Dt5cyA",
+        "domain": ".udemycdn.com",
+        "path": "/",
+        "expires": 1771987708.772113,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None"
+    },
+    {
+        "name": "cf_clearance",
+        "value": "NvFBrW2JRpDsg4RmWhbxcEFsEhWUFylziYEUzxBCdC4-1771985885-1.2.1.1-aeIrazQq9uB3A1DcxOtQNydgYxbKxifOBebaVXGxsWu9FTqc2aXjSh8h2Cn8CQ4ClUGwSIWOeEzvLTxSYJUoS2uOOLDE86qmWgbwhABwz23az_Qq3c4XoVEcvppoWZ.lFTU_fBVUbd2zRmgz3RY5ynFsBFKcc7lhMQXUZaB.5hLGKgxfHPMysceyKLGuTtuykHa8Nzq4.UfE1QLdtEzJM46ka3V_oACp9Dfa9C9BUNI",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521909.288437,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "None",
+        "partitionKey": "https://udemy.com",
+        "_crHasCrossSiteAncestor": false
+    },
+    {
+        "name": "AMP_MKTG_5a3d2e29ec",
+        "value": "JTdCJTdE",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521913,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMP_5a3d2e29ec",
+        "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjI2ODRmZjFhMy02Mzk2LTRiNGMtODA0YS05OGI5MjU3YzcxN2YlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjIxZmFlOTJjMDgxNTM0NDZkYTFmODExZjRmNmI1MGI5MiUyMiUyQyUyMnNlc3Npb25JZCUyMiUzQTE3NzE5ODU5MTMwNDUlMkMlMjJvcHRPdXQlMjIlM0FmYWxzZSUyQyUyMmxhc3RFdmVudFRpbWUlMjIlM0ExNzcxOTg1OTMyNjg3JTJDJTIybGFzdEV2ZW50SWQlMjIlM0E3JTJDJTIycGFnZUNvdW50ZXIlMjIlM0ExJTdE",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521932,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_user_jwt",
+        "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzI0MTQ2MDM3LCJlbWFpbCI6InRyYWluaW5ndXNlcjMxQGF6aXJvbGVhcm4uY29tIiwiaXNfc3VwZXJ1c2VyIjpmYWxzZSwiZ3JvdXBfaWRzIjpbXX0.El4hkKNLOCi1M6AhkQsEeFGgRL8PnuqVZ9jeGBpS1Dc",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1774577934.082668,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ufb_acc",
+        "value": "\"3@bg9v9zsYPca2cjGQk6rmt426fqFVEdbi7Iv5fF8jb5Vd1N3mhXpoyC_UuD57KFzt\"",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521935.295165,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_credit_unseen",
+        "value": "0",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1771993134.08325,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_credit_last_seen",
+        "value": "None",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1803521934.083307,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "csrftoken",
+        "value": "Ia2cDT9TsEwlMWJNev4ihkC7d3XN3e2G",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1803435535.295796,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_locale",
+        "value": "en_US",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1803521934.083679,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "client_id",
+        "value": "bd2565cb7b0c313f5e9bae44961e8db2",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1773299611.083734,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "access_token",
+        "value": "lcPJDBjvfeathUxRU7obR6W2CKc4W3b5M6GjePpf",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1773299611.083827,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "dj_session_id",
+        "value": "y2pygmzsfzr9qlao69buz4nkczpmk37o",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1774577935.2959,
+        "httpOnly": true,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_user",
+        "value": "324146037",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.260033,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_cache_logged_in",
+        "value": "1",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1772072340.261265,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "OptanonConsent",
+        "value": "isGpcEnabled=0&datestamp=Wed+Feb+25+2026+07%3A48%3A56+GMT%2B0530+(India+Standard+Time)&version=202407.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=f1ac9d3a-66bd-4acf-8869-6dd2938ae67c&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0003%3A0%2CC0002%3A0&AwaitingReconsent=false",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521936,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMP_f353e4295f",
+        "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJhNjg1M2UwOS01OGE3LTQyMWItYTM1Zi02YWM2ODliYWE3ZGElMjIlMkMlMjJ1c2VySWQlMjIlM0EzMjQxNDYwMzclMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg1OTM4MTUxJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTk4NTkzODE2MyUyQyUyMmxhc3RFdmVudElkJTIyJTNBMiUyQyUyMnBhZ2VDb3VudGVyJTIyJTNBMSU3RA==",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521938,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "AMP_7269f546a4",
+        "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjI5YjQxYzQ2MC04M2VjLTQ3YWItYTVkMy1jMGI1NGJkYmZmM2UlMjIlMkMlMjJ1c2VySWQlMjIlM0EzMjQxNDYwMzclMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg1OTEzMDM5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTk4NTkzODE2NCUyQyUyMmxhc3RFdmVudElkJTIyJTNBNSUyQyUyMnBhZ2VDb3VudGVyJTIyJTNBMiU3RA==",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1803521938,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "eventing_session_id",
+        "value": "NzUyM2M1MTYtMzY1Yi00Nj-1771987738782",
+        "domain": ".udemy.com",
+        "path": "/",
+        "expires": 1771987738,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "Strict"
+    },
+    {
+        "name": "evi",
+        "value": "\"3@bITL0k1GkRByRvmz6bqzgJ2jkvkdTdWBztN7WPwtk3zuBkma7X1BCaS7\"",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1774577940.257713,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "ud_rule_vars",
+        "value": "\"eJx9jcEOgyAQBX_FcG01yyJW-RYSsiJY0qakgF6M_16TtklPvb68mdlYoTS74iazhhxKTIp7cgNa6LkUbdtNxH3PuW99N0oYB1Q2xltwTFVs08yHlMubNRMVp49dMwTsasAaZQWoeK-gbUCIDvEEoAA0Ox-vOx1oiYu9mpLI-2BNjkuyzqyUAo33jy2mmR7B_kDJPReX_xbFpZEggMO3uLP9BaEUR7U=:1vv4U1:dxcucTOrH5GKq-EwP8nAPEELbZjLb1SI1y_NyF1t3do\"",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1806545941.335212,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax"
+    },
+    {
+        "name": "_dd_s",
+        "value": "rum=0&expire=1771986835347",
+        "domain": "azirotechnologies.udemy.com",
+        "path": "/",
+        "expires": 1771986842,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Strict"
+    }
+]

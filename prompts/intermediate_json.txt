@@ -1,0 +1,29 @@
+Act as a Senior Technical Recruiter.
+
+Generate 15 Multiple Choice Questions (MCQs) for a Junior Python Developer role.
+
+Topics:
+- Linux: find, grep, chmod, directory structure
+- Python Basics: Strings, Lists, Tuples, Loops, Conditionals
+
+Return output STRICTLY in valid JSON format like this:
+
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "question": "Question text",
+      "options": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}
+
+Do not add explanations.
+Do not add markdown.
+Return only valid JSON.

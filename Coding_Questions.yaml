@@ -1,0 +1,373 @@
+- id: 1
+  title: Reverse a String
+  description: Write a function to reverse a string without using built-in reverse functions.
+  function:
+    python: 'def solve(s):'
+  tests_cases:
+    - input: "hello"
+      expected: "olleh"
+    - input: "world"
+      expected: "dlrow"
+    - input: ""
+      expected: ""
+    - input: "a"
+      expected: "a"
+    - input: "ab"
+      expected: "ba"
+    - input: "racecar"
+      expected: "racecar"
+    - input: "A man, a plan, a canal: Panama"
+      expected: "amanaP :lanac a ,nalp a ,nam A"
+    - input: "12345"
+      expected: "54321"
+    - input: "python"
+      expected: "nohtyp"
+    - input: "madam"
+      expected: "madam"
+    - input: "level"
+      expected: "level"
+    - input: "rotor"
+      expected: "rotor"
+    - input: "stats"
+      expected: "stats"
+    - input: "deified"
+      expected: "deified"
+    - input: "refer"
+      expected: "refer"
+
+- id: 2
+  title: Fibonacci Sequence
+  description: Generate the nth Fibonacci number.
+  function:
+    python: 'def solve(n):'
+  tests_cases:
+    - input: 0
+      expected: 0
+    - input: 1
+      expected: 1
+    - input: 2
+      expected: 1
+    - input: 3
+      expected: 2
+    - input: 4
+      expected: 3
+    - input: 5
+      expected: 5
+    - input: 6
+      expected: 8
+    - input: 7
+      expected: 13
+    - input: 8
+      expected: 21
+    - input: 9
+      expected: 34
+    - input: 10
+      expected: 55
+    - input: 11
+      expected: 89
+    - input: 12
+      expected: 144
+    - input: 13
+      expected: 233
+    - input: 15
+      expected: 610
+
+- id: 3
+  title: Check for Palindrome
+  description: Determine if a given string is a palindrome.
+  function:
+    python: 'def solve(s):'
+  tests_cases:
+    - input: "racecar"
+      expected: True
+    - input: "hello"
+      expected: False
+    - input: ""
+      expected: True
+    - input: "A"
+      expected: True
+    - input: "madam"
+      expected: True
+    - input: "level"
+      expected: True
+    - input: "rotor"
+      expected: True
+    - input: "stats"
+      expected: True
+    - input: "deified"
+      expected: True
+    - input: "refer"
+      expected: True
+    - input: "A man, a plan, a canal: Panama"
+      expected: False
+    - input: "Was it a car or a cat I saw?"
+      expected: False
+    - input: "No 'x' in Nixon"
+      expected: False
+    - input: "Eva, can I see bees in a cave?"
+      expected: False
+    - input: "Mr. Owl ate my metal worm"
+      expected: False
+
+- id: 4
+  title: Find Maximum in a List
+  description: Find the maximum value in a list of numbers.
+  function:
+    python: 'def solve(lst):'
+  tests_cases:
+    - input: [1, 2, 3, 4, 5]
+      expected: 5
+    - input: [5, 4, 3, 2, 1]
+      expected: 5
+    - input: [-1, -2, -3, -4, -5]
+      expected: -1
+    - input: [1]
+      expected: 1
+    - input: []
+      expected: None
+    - input: [1, 1, 1, 1, 1]
+      expected: 1
+    - input: [1, 2, 3, 2, 1]
+      expected: 3
+    - input: [5, 2, 9, 1, 5, 6]
+      expected: 9
+    - input: [-5, -2, -9, -1, -5, -6]
+      expected: -1
+    - input: [0, 0, 0, 0, 0]
+      expected: 0
+    - input: [10, 5, 20, 15, 25]
+      expected: 25
+    - input: [-10, -5, -20, -15, -25]
+      expected: -5
+    - input: [3.14, 2.71, 1.618]
+      expected: 3.14
+    - input: [-3.14, -2.71, -1.618]
+      expected: -1.618
+    - input: [1, 2, 3, 4, 5, -10]
+      expected: 5
+
+- id: 5
+  title: Factorial Calculation
+  description: Calculate the factorial of a non-negative integer.
+  function:
+    python: 'def solve(n):'
+  tests_cases:
+    - input: 0
+      expected: 1
+    - input: 1
+      expected: 1
+    - input: 2
+      expected: 2
+    - input: 3
+      expected: 6
+    - input: 4
+      expected: 24
+    - input: 5
+      expected: 120
+    - input: 6
+      expected: 720
+    - input: 7
+      expected: 5040
+    - input: 8
+      expected: 40320
+    - input: 9
+      expected: 362880
+    - input: 10
+      expected: 3628800
+    - input: 11
+      expected: 39916800
+    - input: 12
+      expected: 479001600
+    - input: 13
+      expected: 6227020800
+    - input: 15
+      expected: 1307674368000
+
+- id: 6
+  title: Prime Number Check
+  description: Check if a given number is prime.
+  function:
+    python: 'def solve(n):'
+  tests_cases:
+    - input: 2
+      expected: True
+    - input: 3
+      expected: True
+    - input: 4
+      expected: False
+    - input: 5
+      expected: True
+    - input: 6
+      expected: False
+    - input: 7
+      expected: True
+    - input: 8
+      expected: False
+    - input: 9
+      expected: False
+    - input: 10
+      expected: False
+    - input: 11
+      expected: True
+    - input: 13
+      expected: True
+    - input: 17
+      expected: True
+    - input: 19
+      expected: True
+    - input: 23
+      expected: True
+    - input: 29
+      expected: True
+
+- id: 7
+  title: Anagram Check
+  description: Determine if two strings are anagrams of each other.
+  function:
+    python: 'def solve(s1, s2):'
+  tests_cases:
+    - input: ("listen", "silent")
+      expected: True
+    - input: ("hello", "world")
+      expected: False
+    - input: ("debit card", "bad credit")
+      expected: True
+    - input: ("dormitory", "dirty room")
+      expected: True
+    - input: ("conversation", "voices rant on")
+      expected: True
+    - input: ("astronomer", "moon starer")
+      expected: True
+    - input: ("eleven plus two", "twelve plus one")
+      expected: True
+    - input: ("a decimal point", "i'm a dot in place")
+      expected: True
+    - input: ("the Morse Code", "here come dots")
+      expected: True
+    - input: ("schoolmaster", "the classroom")
+      expected: True
+    - input: ("William Shakespeare", "I am a weakish speller")
+      expected: True
+    - input: ("Tom Marvolo Riddle", "I am Lord Voldemort")
+      expected: True
+    - input: ("rail safety", "fairy tales")
+      expected: True
+    - input: ("funeral", "real fun")
+      expected: True
+    - input: ("adultery", "true lady")
+      expected: True
+
+- id: 8
+  title: Remove Duplicates from List
+  description: Remove duplicate elements from a list while preserving order.
+  function:
+    python: 'def solve(lst):'
+  tests_cases:
+    - input: [1, 2, 2, 3, 4, 4, 5]
+      expected: [1, 2, 3, 4, 5]
+    - input: [1, 1, 1, 1, 1]
+      expected: [1]
+    - input: [1, 2, 3, 4, 5]
+      expected: [1, 2, 3, 4, 5]
+    - input: []
+      expected: []
+    - input: [1]
+      expected: [1]
+    - input: [1, 2, 1, 3, 2, 4, 3, 5]
+      expected: [1, 2, 3, 4, 5]
+    - input: ["a", "b", "a", "c", "b", "d"]
+      expected: ["a", "b", "c", "d"]
+    - input: [1, "a", 1, "b", "a"]
+      expected: [1, "a", "b"]
+    - input: [1.0, 2.0, 1.0, 3.0]
+      expected: [1.0, 2.0, 3.0]
+    - input: [True, False, True, True]
+      expected: [True, False]
+    - input: [None, None, 1, None]
+      expected: [None, 1]
+    - input: [1, 2, 3, 4, 5, 1, 2, 3]
+      expected: [1, 2, 3, 4, 5]
+    - input: [5, 4, 3, 2, 1, 5, 4, 3]
+      expected: [5, 4, 3, 2, 1]
+    - input: [1, 1, 2, 2, 3, 3]
+      expected: [1, 2, 3]
+    - input: [1, 2, 3, 1, 2, 3]
+      expected: [1, 2, 3]
+    - input: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+- id: 9
+  title: Binary Search
+  description: Implement binary search on a sorted list.
+  function:
+    python: 'def solve(lst, target):'
+  tests_cases:
+    - input: ([2, 5, 7, 8, 11, 12], 12)
+      expected: 5
+    - input: ([2, 5, 7, 8, 11, 12], 0)
+      expected: -1
+    - input: ([2, 5, 7, 8, 11, 12], 5)
+      expected: 1
+    - input: ([2, 5, 7, 8, 11, 12], 13)
+      expected: -1
+    - input: ([2, 5, 7, 8, 11, 12], 2)
+      expected: 0
+    - input: ([2, 5, 7, 8, 11, 12], 11)
+      expected: 4
+    - input: ([2, 5, 7, 8, 11, 12], 8)
+      expected: 3
+    - input: ([1], 1)
+      expected: 0
+    - input: ([1], 0)
+      expected: -1
+    - input: ([], 5)
+      expected: -1
+    - input: ([1, 2, 3, 4, 5], 3)
+      expected: 2
+    - input: ([1, 2, 3, 4, 5], 6)
+      expected: -1
+    - input: ([1, 5, 8, 12, 15], 15)
+      expected: 4
+    - input: ([1, 5, 8, 12, 15], 1)
+      expected: 0
+    - input: ([1, 5, 8, 12, 15], 8)
+      expected: 2
+
+- id: 10
+  title: Merge Sort
+  description: Implement the merge sort algorithm.
+  function:
+    python: 'def solve(lst):'
+  tests_cases:
+    - input: [5, 2, 8, 1, 9, 4]
+      expected: [1, 2, 4, 5, 8, 9]
+    - input: [1, 2, 3, 4, 5]
+      expected: [1, 2, 3, 4, 5]
+    - input: [5, 4, 3, 2, 1]
+      expected: [1, 2, 3, 4, 5]
+    - input: []
+      expected: []
+    - input: [1]
+      expected: [1]
+    - input: [1, 1, 1, 1, 1]
+      expected: [1, 1, 1, 1, 1]
+    - input: [5, 2, 8, 1, 9, 4, 7, 3, 6]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    - input: ["d", "a", "c", "b"]
+      expected: ["a", "b", "c", "d"]
+    - input: [3.14, 1.618, 2.71]
+      expected: [1.618, 2.71, 3.14]
+    - input: [True, False, True, False]
+      expected: [False, False, True, True]
+    - input: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    - input: [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    - input: [5, 5, 5, 5, 5]
+      expected: [5, 5, 5, 5, 5]
+    - input: [1, 5, 2, 8, 3, 9, 4, 7, 6]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    - input: [9, 8, 7, 6, 5, 4, 3, 2, 1]
+      expected: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    - input: [4, 1, 3, 2]
+      expected: [1, 2, 3, 4]

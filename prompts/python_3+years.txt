@@ -1,0 +1,44 @@
+Act as a Senior Python Technical Interviewer.
+
+Generate 25 coding interview questions for Python developers with 3 to 7 years of experience.
+
+Requirements:
+
+1. Questions must NOT be from DSA.
+2. Focus on:
+   - File handling
+   - JSON processing
+   - APIs
+   - Logging
+   - Data transformation
+   - Error handling
+   - Multithreading basics
+   - System scripting
+3. Each question must include:
+   - id
+   - title
+   - difficulty (medium or hard)
+   - experience (3-7 years)
+   - topic
+   - problem
+   - function_signature
+   - constraints (max 3 short points)
+   - test_cases (exactly 5 short cases only)
+
+Formatting rules (VERY IMPORTANT):
+
+1. Output strictly in YAML.
+2. Add a blank line between:
+   - problem
+   - function_signature
+   - constraints
+   - test_cases
+   - next question
+3. Use block format | for problem and function_signature.
+4. Each question must be visually spaced and readable.
+5. Keep test cases short (max 5).
+6. Do not include long implementations.
+7. Function signature only, not full implementation.
+
+
+

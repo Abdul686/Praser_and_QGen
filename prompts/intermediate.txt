@@ -1,0 +1,14 @@
+Act as a Senior Technical Recruiter. Generate 15 Multiple Choice Questions (MCQs) for a Junior Python Developer role.
+
+Topics to Cover:
+- Linux: find, grep, chmod, directory structure.
+- Python Basics: Strings, Lists, Tuples, Loops, Conditionals.
+
+Format:
+Question [Number]: [Text]
+Options:
+A. [Option]
+B. [Option]
+C. [Option]
+D. [Option]
+- Correct Answer

@@ -1,0 +1,44 @@
+# Environment variables
+.env
+.env.*
+
+# Python environments
+venv/
+.venv/
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Outputs (optional)
+outputs/
+``
+# ======================
+# Playwright / Browser data (CRITICAL)
+# ======================
+playwright_udemy_session/
+udemy_scraper_new/playwright_udemy_session/
+udemy_scraper/playwright_udemy_session/
+
+# Browser storage
+**/IndexedDB/
+**/Local Storage/
+**/Session Storage/
+**/Extension Rules/
+**/Extension Scripts/
+**/Extension State/
+**/GCM Store/
+**/shared_proto_db/
+
+# Logs
+*.log
+*.log.*

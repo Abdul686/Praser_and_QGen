@@ -1,0 +1,5 @@
+Generate 15 basic MCQs on Python and Linux for a job interview.
+Provide:
+- Question
+- 4 Options
+- Correct Answer
